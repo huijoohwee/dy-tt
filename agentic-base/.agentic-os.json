@@ -1,0 +1,38 @@
+{
+  "schema": "agentic-os/repository-profile/v1",
+  "repository": "github.com/huijoohwee/agentic-base",
+  "canonical": {
+    "localRef": "refs/heads/main",
+    "remoteRef": "refs/remotes/origin/main"
+  },
+  "adapters": {
+    "repository": {
+      "id": "git",
+      "version": "1"
+    },
+    "provider": {
+      "id": "github",
+      "version": "1"
+    }
+  },
+  "requiredChecks": [
+    "check"
+  ],
+  "capabilities": [
+    "protected-integration:pull-request",
+    "remove-clean-worktree-cleanup-opt-in"
+  ],
+  "authority": {
+    "runtime": "consumer",
+    "release": "consumer"
+  },
+  "cleanup": {
+    "localBranch": "retain",
+    "remoteBranch": "retain",
+    "remoteTrackingRef": "retain",
+    "unreachableObjects": "retain",
+    "worktreeProjection": "remove-clean",
+    "worktreeRegistration": "remove-clean"
+  },
+  "profileDigest": "a55816d9f08eb98e6cacdbdb1a09cafc4fc937386443b5dcae02bb849bf4fd31"
+}

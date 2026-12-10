@@ -1,0 +1,8 @@
+{
+  "name": "agentic-base local demo",
+  "short_name": "agentic-base",
+  "description": "Local-first structured data and view projections",
+  "start_url": "/demo/",
+  "scope": "/demo/",
+  "display": "standalone"
+}

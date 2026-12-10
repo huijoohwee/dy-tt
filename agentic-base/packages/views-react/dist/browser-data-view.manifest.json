@@ -1,0 +1,247 @@
+{
+  "schema": "agentic-base/browser-data-view-artifact/v1",
+  "package": "@agentic-base/views-react",
+  "sourceContract": "agentic-base/browser-data-view/v1",
+  "bundle": {
+    "esbuild": "0.25.12",
+    "react": "18.3.1",
+    "reactDom": "18.3.1",
+    "format": "esm",
+    "target": "es2022",
+    "offline": true
+  },
+  "inputs": [
+    {
+      "path": "packages/views-react/src/InlineCodeList.tsx",
+      "bytes": 412,
+      "sha256": "4e64b85c3441e332fdd97fa212af558c09962173d48962a34814ca548ffcc574"
+    },
+    {
+      "path": "packages/views-react/src/browser/BrowserKanbanHost.tsx",
+      "bytes": 2699,
+      "sha256": "f94fbd226de1a9786585919867a132ab1893c8d56f8ba3be95fc28c1a5bf1bc7"
+    },
+    {
+      "path": "packages/views-react/src/browser/DashboardChartBrowser.tsx",
+      "bytes": 1873,
+      "sha256": "f228f47d59d60ce1091f23c81c64f8cf2198a82f236a439c34171f12aa0132fc"
+    },
+    {
+      "path": "packages/views-react/src/browser/DataViewBrowserAdapter.tsx",
+      "bytes": 12816,
+      "sha256": "97dca878075a0e0ca4a051f89ee9f522834cc9d43956a5f3ed060981d6cffcc1"
+    },
+    {
+      "path": "packages/views-react/src/browser/RecordViewToolbar.tsx",
+      "bytes": 5078,
+      "sha256": "5e7724dec64ce8d9715c21853d157f79a6b68469a96765460cbf7dd603fae36f"
+    },
+    {
+      "path": "packages/views-react/src/browser/base-profile.css",
+      "bytes": 2022,
+      "sha256": "d7b34f1b882c972c4b2ec882688550ce2de1ceb43099ea9bc9035e4584140b2b"
+    },
+    {
+      "path": "packages/views-react/src/browser/base-profile.pin.json",
+      "bytes": 652,
+      "sha256": "818654f0fd489fea552c98113392c5f7dfce5af48c7e8fbfaceee3886120e298"
+    },
+    {
+      "path": "packages/views-react/src/browser/browserDataView.css",
+      "bytes": 19613,
+      "sha256": "4138547caffd2ab5e0e4c6eb9d2aaf1e13f3f0258f4465b990b003b7db8ee44a"
+    },
+    {
+      "path": "packages/views-react/src/browser/index.ts",
+      "bytes": 448,
+      "sha256": "15b68dcf1145f0491fc10b595ab93d71c518806690d43df974035edbca526e6d"
+    },
+    {
+      "path": "packages/views-react/src/browser/mountBrowserView.ts",
+      "bytes": 985,
+      "sha256": "6cb3f7701026c5ec6de8f2863f9781295620b148cd0acd84d6f813e72fb03056"
+    },
+    {
+      "path": "packages/views-react/src/browser/shared-ui-profile.css",
+      "bytes": 27713,
+      "sha256": "b65cacafb21d31274e43b9cdf12aa565b075d0286cbd4803964fc57870c75740"
+    },
+    {
+      "path": "packages/views-react/src/browser/shared-ui-profile.pin.json",
+      "bytes": 1024,
+      "sha256": "faf46b41288f9d8b61cbb14aeadd7230110cb884df62855259541203f1191b6a"
+    },
+    {
+      "path": "packages/views-react/src/controls/icons.json",
+      "bytes": 15324,
+      "sha256": "4012220bdd2ee9bb3b3e67899e05758ad3cc8516bf22f4217684721f7d66d6b2"
+    },
+    {
+      "path": "packages/views-react/src/controls/icons.pin.json",
+      "bytes": 285,
+      "sha256": "ca7743be106b7ac4cc3693e24ab42119e838570805ad1ce3ac36f93957c62fd5"
+    },
+    {
+      "path": "packages/views-react/src/dashboard/DashboardCharts.tsx",
+      "bytes": 11144,
+      "sha256": "513b1fb32b052a46d612d5660c7b5c73fee84df0f7707863fab9a1dc0adbd059"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanCard.tsx",
+      "bytes": 21866,
+      "sha256": "4166effcb87cd47fe0bac7ca72fb4c13056da828c8dc6e38310066900d18c5fb"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanCell.tsx",
+      "bytes": 2146,
+      "sha256": "e04b619ffc3017656663eabadbe6dd1fb0f1f34430c350250c0e6f5aab97be19"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanDropPreview.tsx",
+      "bytes": 2905,
+      "sha256": "09b5567eb6c8bf3f5350825c1883f822a7bdf50b81bb1f5f19a047b44bca5302"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanGroup.tsx",
+      "bytes": 9246,
+      "sha256": "d98bc331105d603b3c2ac2656221151837f40c024609c3f2efae6ed0b360d2a2"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanHostContext.tsx",
+      "bytes": 3368,
+      "sha256": "74812fba0863d1fb2276f07b24dfd7c3fc0c1704bd1146efd8822803029afdbc"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanNewRecordDividerRow.tsx",
+      "bytes": 412,
+      "sha256": "e12b5be6ed25e720dccdf3c8abb2df45d8dffe9e1a9f7860dc650772cc071055"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanTypeBadge.tsx",
+      "bytes": 549,
+      "sha256": "eeac8e7b8a5d450dcbc19bc3e47698ab4a599aa706e413f69154fd065aac18f2"
+    },
+    {
+      "path": "packages/views-react/src/kanban/KanbanView.tsx",
+      "bytes": 12047,
+      "sha256": "4422b7ae6790a46f8b23bc388cc4eacfb9ca2337a0183d334aa26f367c7ea79d"
+    },
+    {
+      "path": "packages/views-react/src/kanban/grouping.ts",
+      "bytes": 1182,
+      "sha256": "9501a78237db5ffcff3e64b4e8400c198187b57e826ea4638f6b985320ac7c66"
+    },
+    {
+      "path": "packages/views-react/src/kanban/kanbanDragIntent.ts",
+      "bytes": 1738,
+      "sha256": "92e5fb6329fd2eaa5d2b73ad990b16569f6046c0d9109f61d5ec9acd8f75a867"
+    },
+    {
+      "path": "packages/views-react/src/kanban/kanbanDragVisualState.ts",
+      "bytes": 2226,
+      "sha256": "d35e8fd8247b9b9dbed5e8733ce5c2428f965b163437560d2d5bd5ac24180da8"
+    },
+    {
+      "path": "packages/views-react/src/kanban/kanbanMenu.ts",
+      "bytes": 1331,
+      "sha256": "35cfb8baf3f48b423912b4f7a37dacd7f26a1220ceb63e6442e559a8e66e4390"
+    },
+    {
+      "path": "packages/views-react/src/kanban/kanbanMoveOutcomes.ts",
+      "bytes": 2900,
+      "sha256": "67b560735014109003b56797227c73a92517607b5cb7a7c63c6184e86f02df5d"
+    },
+    {
+      "path": "packages/views-react/src/kanban/kanbanReorder.ts",
+      "bytes": 4558,
+      "sha256": "ed8d8068fd63b3ed11b8805e68d13035c1ec132980803dcd9671f1ae904cf942"
+    },
+    {
+      "path": "packages/views-react/src/kanban/useKanbanDragAndDrop.ts",
+      "bytes": 23423,
+      "sha256": "005725d010b02b8cea651381ae53692d228e6a4256f64b41cf4df127999de523"
+    },
+    {
+      "path": "packages/views-react/src/table/BaseColumnHeaderMenu.tsx",
+      "bytes": 10234,
+      "sha256": "04d73b78e8bd805bc5c4be01771daff8e4bd583b305b0a2ae0b5316d7ad7f165"
+    },
+    {
+      "path": "packages/views-react/src/table/BaseTableHost.tsx",
+      "bytes": 30430,
+      "sha256": "2b7683e3f42db751ae3ac1a57e9c305d82a8a4f47fae18f121b3573c3dcb74a6"
+    },
+    {
+      "path": "packages/views-react/src/table/ColumnsTableView.tsx",
+      "bytes": 13068,
+      "sha256": "cb380791c4092908db9d460a2a56e7c1d324c6725dada51bc965103acc0f5bdc"
+    },
+    {
+      "path": "packages/views-react/src/table/MultiDimTableView.tsx",
+      "bytes": 1819,
+      "sha256": "f2a81aa25df8b58ff9ce29344afa35f69f78537621fc0b71c236c0b9192c1718"
+    },
+    {
+      "path": "packages/views-react/src/table/TableCore.tsx",
+      "bytes": 1814,
+      "sha256": "e52e4a6341ab362410efacb4cbfee8fb49962e99c034d31bdebc14330a576ace"
+    },
+    {
+      "path": "packages/views-react/src/table/TableHostContext.tsx",
+      "bytes": 1370,
+      "sha256": "6db07011e56ba2d5091ed010791e49b77c78a883f13bd0be623e9f0781cc24f9"
+    },
+    {
+      "path": "packages/views-react/src/table/TableView.tsx",
+      "bytes": 29701,
+      "sha256": "638600189722f707266ac099a330c3a07f55299bdbfc39ec91ce1d421ec0efe4"
+    },
+    {
+      "path": "packages/views-react/src/table/TableViewHeader.tsx",
+      "bytes": 7304,
+      "sha256": "1b96a129f9829bebf8f244a67e6b71a5d08f7b93fbd8091b14653c395f795d86"
+    },
+    {
+      "path": "packages/views-react/src/table/ViewColumnType.ts",
+      "bytes": 1543,
+      "sha256": "3971e7e50ddf1fc5c3cbcdfe752e04b8421901d4394851f1fbe3cf1334e0e463"
+    },
+    {
+      "path": "packages/views-react/src/table/dataViewDensity.ts",
+      "bytes": 1183,
+      "sha256": "75d33565efdafad586e1c1b0822be9fec1fc2925b1b26e134c1dda471580c8fd"
+    },
+    {
+      "path": "packages/views-react/src/table/rowSelection.ts",
+      "bytes": 4724,
+      "sha256": "cf124567da7bbbe7f7d225d7ebe50a0c8d0cefd7f09ed3db1bd306cddff63e4a"
+    },
+    {
+      "path": "packages/views-react/src/table/stickyHierarchy.ts",
+      "bytes": 6249,
+      "sha256": "df86022604476d7261103f989067d06502eadf66728b426687c791f56dbdf332"
+    },
+    {
+      "path": "src/record-links.mjs",
+      "bytes": 5922,
+      "sha256": "e93cb76b0b59b60af426be88b8bbd5b6ba1357ee771c1905ddfc339ba73003dc"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "browser-data-view.js",
+      "bytes": 397083,
+      "sha256": "bb0132cc66fb9caa1b19d3762ac3426141633125268beb54c314ef7a0a2e9be5"
+    },
+    {
+      "path": "dropdown-menus.js",
+      "bytes": 23259,
+      "sha256": "9d45bc781ec63406eaade0b35d5cf0d28a680b465800eaba920814516366838e"
+    },
+    {
+      "path": "browser-data-view.css",
+      "bytes": 65402,
+      "sha256": "6f82aaf88ed6f72c22d51750d7c816a74d73a2805e889c2d05d553417f3897b2"
+    }
+  ]
+}

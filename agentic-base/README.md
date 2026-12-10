@@ -1,0 +1,69 @@
+# agentic-base
+
+One portable, headless contract for explicitly base-owned records and deterministic Table, Multi-dimensional Table, Kanban, and Calendar projections. The first adapter stores data in the current browser origin with IndexedDB. The core has no runtime dependencies and makes no network requests.
+
+## Linked records
+
+Import `createRecordRelation` and `createRecordLinkCodec` from `@agentic-base/views-react/record-links` in a headless service or from the offline browser data-view bundle in a UI. The headless import installs without UI peers. Hosts using the React source entries supply React, React DOM, Lucide and Agentic Design System. The host supplies two collections of stable string IDs and one list of directed links. Both lookups return the same immutable edges in declaration order. IDs belong to their respective collections. An optional label preserves a source spelling or describes the link.
+
+```js
+const membership = createRecordRelation({
+  sources: ['a', 'b'], targets: ['x'], links: [{ source: 'a', target: 'x' }]
+});
+membership.from('a'); // [{ source: 'a', target: 'x' }]
+membership.to('x');   // the same edge
+membership.from('b'); // []
+```
+
+Configure bookmark parameter names with `createRecordLinkCodec({ fragment, views })`. Each view declares `view`, an optional `record` parameter name (defaults to the view name), and an optional `group` parameter name. Declare `requireGroup: true` when record IDs must be scoped to their table or collection. Use `href({ view, record, group })` to link a record or a group and `parse(location.hash)` to resolve it. The host owns evidence, visibility, history, filtering and pagination. Once the linked row is on the current page, pass `selectedRowId`, `onActivateRow`, and `revealSelection: true` to the table update to move keyboard focus after rendering.
+
+### Record link fields
+
+Use `field.set` with a base revision, table ID and field definition to add or edit a field. A `recordLink` field stores target record IDs. Its `link` settings specify `targetTableId`, `displayFieldId`, `supportingFieldIds` and `multiple`. Single and multiple links use the same array representation. Existing links must fit the new settings. A record with incoming links must be unlinked before deletion.
+
+Use `createRecordFieldIndex(tables, records)` on an authorized snapshot for picker choices and incoming and outgoing links. Load the linked table workspace with `loadRecordWorkspace()`, passing the host’s operation runner and shared table renderer. Load the reusable editor and picker with `loadRecordFieldControls()`. Both accept save callbacks so the host owns persistence. In the local app, open a column menu and choose **Edit field**, or open **Linked records** to add a field and follow links between rows. Bookmarks restore the table and selected record.
+
+## Local demo
+
+Requires Node.js 22 or later for the development scripts. No package install is needed.
+
+```sh
+npm run dev
+```
+
+Open `http://127.0.0.1:4174/`. Choose **Create local sample** to create a base and sample records. Reload the page to read the same origin-local data. The service worker caches only the static demo and source modules; record data stays in IndexedDB.
+
+## Contract use
+
+Import `createBaseEngine` and `IndexedDBAdapter` from `src/index.mjs`. Supply an authorization callback for each operation. The callback is the caller's local policy hook; it is not an identity system or a security boundary against other same-origin code. See [Product scope](docs/PRODUCT.md), [development](docs/DEVELOPMENT.md), [deployment](docs/DEPLOY.md), and [rollback](docs/ROLLBACK.md).
+
+Record writes require both an expected base revision and, for update/delete, an expected record revision. Conflicts return typed errors without partial writes. Views are pure projections of a bounded snapshot.
+
+## Scope and status
+
+This public repository remains canonical. `agentic-base-private-archive` is a private,
+frozen history copy, not a package, build, or release source. Follow the [shared private
+archive policy](https://github.com/huijoohwee/agentic-os/blob/main/guides/PRIVATE-ARCHIVE-POLICY.md).
+
+The demo is a projection harness, not a second product UI. This repository is the canonical Git source for the shared views; exact commit pins are consumed through Git access. Table and Multi-dimensional Table share one Base grid; the optional graph overlay remains a host callback. Dashboard visuals, saved-view settings, reusable MainPanel settings, FloatingPanel shell/close visuals, and Workflow Manager field presentation also use neutral host contracts. `packages/views-react/migration-source.json` pins 54 source/candidate pairs to canonical `agentic-graph` main with SHA-256 digests. Graph imports Base React views from an exact commit pin, and Shoply consumes the bounded browser Table artifact from an exact Base commit pin. Graph-specific schemas, controls, data formatting, drag policy, field actions, outer panels, and Mission content remain host supplied. Both consumers retain their data and product lifecycle. FloatingPanel placement/lifecycle and complete interaction parity remain open. No competing renderer is retained.
+
+This implementation does not provide file storage, remote sync, an edge database, MCP/WebMCP servers, or production deployment. The repository's original materials are licensed under MIT; see [LICENSE](LICENSE). Third-party components retain their own licenses and notices. `package.json` remains private to prevent registry publication; GitHub source visibility does not publish a package. No consumer data or credentials belong in this repository.
+
+Graph PR #1470 was closed as superseded by merged successor #1471, which includes the same functional view changes and later Calendar refinements. Graph's current `main` passed its protected Integration Gate. Graph imports the shared React views from Base, while Shoply embeds the bounded browser Table artifact; both keep their schemas, data, authorization, actions, persistence, and host lifecycle. This repository change does not migrate consumer data or deploy either product.
+
+The local Base demo uses port 4174 so it has a separate service-worker and IndexedDB origin from the Design System catalog. Existing data at an older origin stays intact. Native demo fields opt into the same generated shared control geometry as packaged table and panel fields.
+
+Settings frames and field workbenches consume section headers and scroll regions
+directly from `agentic-design-system/react/panels`. Generic section/disclosure
+renderers and their exports are removed from Base; hosts use `PanelDisclosure`
+from Design System and retain their expansion state and callbacks.
+
+Dashboard multiline editing consumes `agentic-design-system/react/rich-text` directly. Its toolbar, source transforms and color controls share the native owner; widget data and save/cancel callbacks remain Base-owned. No Base rich-text adapter entry point is provided.
+
+Dashboard card bodies consume Design System Viewer surfaces directly. Product renderers supply content; Base adds no view/edit lifecycle or replacement renderer.
+
+## Agentic Sheets local workbook
+
+Run `npm run dev:sheets` and open `http://127.0.0.1:4176/agentic-sheets/` (Node.js 22+, no dependency install needed for this runner). Create the sample, change B2 from 2 to 4 and read total 130. The `./sheets` and `./sheets/storage` exports load the same pinned Agentic Sheets release as the embedded editor. Its worksheet grows with accepted edits and supports scalar cells, arithmetic and SUM ranges, revisioned IndexedDB persistence, explicit snapshot download/restore/clone, and a product-scoped offline shell. This is not Excel file or formula compatibility.
+
+`npm run check:sheets` runs the workbook suite and checks the generated static artifact. The real-browser storage fixture is `/test-browser/sheets-check.mjs` on the same local server. Build output is `sheets/dist/`, with exact source/profile/output digests and license notices; it is prepared for the source-owned site controller, not a deployment instruction. [Product specification](https://github.com/huijoohwee/huijoohwee.github.io/blob/main/docs/documents/prd-tad-adr-mvp-gtm-agentic-sheets.md).
