@@ -1,0 +1,19 @@
+{
+  "name": "dy-tt",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check-repository-profile.mjs",
+    "doctor": "agentic-os doctor",
+    "lane": "agentic-os start",
+    "land": "agentic-os land",
+    "successor": "agentic-os successor",
+    "release:common": "agentic-os release-common",
+    "sync:canonical": "agentic-os canonical-sync",
+    "end": "agentic-os release-common complete-adlc --apply --timeout-ms=300000"
+  },
+  "devDependencies": {
+    "agentic-os": "https://codeload.github.com/huijoohwee/agentic-os/tar.gz/60d336b4f87b9baf984f53f3e6b18335e8bc9c1b"
+  }
+}
