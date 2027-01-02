@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: '22.23.0'
-      - uses: huijoohwee/agentic-os/.github/actions/owner-reuse@175c1e820705326c0f73c3cb0ad4c10695c45650
+      - uses: huijoohwee/agentic-os/.github/actions/owner-reuse@cf6305bdd288df74ec98c6394b87ca962939d9bf
         with:
           baseline: b218d998d0b1c220b4723b6fd878d796a3bf0b23
       - run: npm ci --ignore-scripts --no-audit --no-fund

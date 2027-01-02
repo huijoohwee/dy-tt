@@ -336,7 +336,7 @@
   "devDependencies": {
     "@agentic-base/views-react": "https://codeload.github.com/huijoohwee/agentic-base/tar.gz/821e6cdb3174000846f3392bf8e6286be78bd0d2",
     "agentic-design-system": "https://codeload.github.com/huijoohwee/agentic-design-system/tar.gz/ac00a39a8016bc9be4abfa95d10f865d344be730",
-    "agentic-os": "https://codeload.github.com/huijoohwee/agentic-os/tar.gz/175c1e820705326c0f73c3cb0ad4c10695c45650",
+    "agentic-os": "https://codeload.github.com/huijoohwee/agentic-os/tar.gz/cf6305bdd288df74ec98c6394b87ca962939d9bf",
     "js-yaml": "4.3.2",
     "playwright": "1.62.1",
     "react": "18.3.1",
